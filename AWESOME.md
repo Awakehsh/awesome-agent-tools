@@ -290,6 +290,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `com.xquik/mcp`. Auth: OAuth 2.1 or API key. Pricing: no free plan; paid credits via subscription, top-ups, or pay-per-use, and the docs and search tools use no credits ([billing](https://docs.xquik.com/guides/billing))
 
+- **[Kling AI](https://kling.ai/app/mcp/guide)** by KLING AI Pte Ltd
+  - Description: Official remote MCP service for generating videos, images, multi-shot storyboards, reusable subject Elements, and motion-controlled clips
+  - Install: `claude mcp add --transport http kling-ai https://kling.ai/mcp/plugin`, then authenticate via browser OAuth
+  - Features: 19 tools including `text_to_video`, `image_to_video`, `omni_ref_video`, `motion_control`, `text_to_image`, `element_create`, and `query_tasks`; companion skills in [claude-plugin](https://github.com/klingai-tech/claude-plugin)
+  - Supports: Any MCP client (Streamable HTTP)
+  - Note: Registry: `io.github.klingai-dev/kling-ai`. Auth: OAuth 2.1 (DCR + PKCE). Pricing: 12 account, element, catalog, and status tools are free; the 7 media generation tools consume Kling AI account credits ([guide](https://kling.ai/app/mcp/guide))
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
