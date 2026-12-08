@@ -232,6 +232,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP); a desktop server is also available for some paid plans
   - Note: Registry: `com.figma.mcp/mcp`. Auth: browser sign-in to your Figma account. Pricing: Starter plan and View/Collab seats get up to 20 tool calls a month; Dev and Full seats on paid plans get daily and per-minute limits ([rate limits](https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/))
 
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** by IMBA Wallet
+  - Description: Hosted keyless API documentation MCP and Ed25519-signed prepaid spend MCP for issuing virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards with zero crypto-withdrawal endpoints
+  - Install: `claude mcp add --transport http imba-docs https://imbawallet.com/mcp/docs` (read-only docs, no API key) or `claude mcp add --transport http imba-spend https://imbawallet.com/mcp/spend` (Ed25519 signed)
+  - Features: Keyless OpenAPI 3.0.3 schema discovery, prepaid budget isolation, per-request Ed25519 cryptographic signatures, MIT-licensed stdio packages (`@imba_wallet/agent-mcp-docs`, `@imba_wallet/agent-mcp`) and Agent Skill (`skills/imba-agent`)
+  - Supports: Any MCP client (Streamable HTTP and stdio)
+  - Note: Registry: `com.imbawallet/agent-docs` and `com.imbawallet/agent`. Auth: none for `/mcp/docs`; per-request Ed25519 signature for `/mcp/spend`. Pricing: documentation and API exploration are free; card, eSIM, and gift-card purchases draw from a prepaid balance ([docs](https://api-docs.imbawallet.com/agent), [OpenAPI](https://imbawallet.com/openapi/agent.json))
+
 - **[Linear MCP Server](https://linear.app/docs/mcp)** by Linear
   - Description: Linear's hosted MCP server for finding, creating, and updating issues, projects, and comments
   - Install: `claude mcp add --transport http linear-server https://mcp.linear.app/mcp`, then run `/mcp` to sign in
