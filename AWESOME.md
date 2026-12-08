@@ -287,6 +287,7 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Features: `suggest_places`, `place_call`, `get_call_result`, `answer_question` (the user answers a question raised during the call); IVR menus, holds and transfers handled by the voice agent
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.voygr-tech/placecall`. Auth: OAuth sign-in or an `X-API-Key` header. Pricing: a new API key includes 250 free calls, after that it is paid per successful call outcome, no subscription ([pricing](https://voygr.tech/placecall/#pricing)). US numbers only
+
 - **[NeverApply](https://neverapply.co/features/mcp)** by NeverApply
   - Description: Job search for agents: search and match jobs, tailor resumes, answer screening questions, prepare for interviews, and apply to jobs with your approval
   - Install: `claude mcp add --transport http neverapply https://neverapply.co/mcp`, then `claude mcp login neverapply`
