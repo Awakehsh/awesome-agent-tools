@@ -61,14 +61,12 @@ A carefully curated list of third-party tools for AI agents: Skills, MCP servers
 ### Marketplaces & Directories
 
 - **[claude-plugins-official](https://github.com/anthropics/claude-plugins-official)** by Anthropic - Anthropic's official Claude Code plugin marketplace: plugins maintained by Anthropic plus approved third-party plugins from partners and the community
-  - Install: Added automatically on the first interactive Claude Code session; install with `/plugin install <name>@claude-plugins-official`, browse with `/plugin`, or browse on the web at [claude.com/plugins](https://claude.com/plugins)
+  - Install: Added automatically on the first interactive Claude Code session; install with `/plugin install <name>@claude-plugins-official`, browse with `/plugin`, or browse on the web at [claude.com/marketplace/plugins](https://claude.com/marketplace/plugins)
 
 - **[claude-plugins-community](https://github.com/anthropics/claude-plugins-community)** by Anthropic - Read-only mirror of the community plugin marketplace; every plugin is submitted through Anthropic's directory form and passes automated security scanning
   - Install: `claude plugin marketplace add anthropics/claude-plugins-community`, then `claude plugin install <name>@claude-community`
 
 - **[claudemarketplaces.com](https://claudemarketplaces.com/)** - Community directory of Claude Code skills, plugin marketplaces, and MCP servers (independent project, not affiliated with Anthropic)
-
-- **[Claude Plugins Registry](https://claude-plugins.dev/)** - Community-maintained plugin and skill registry with a CLI that adds the marketplace and installs a plugin in one step
 
 ### Notable Plugins
 
@@ -268,13 +266,6 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Features: Market, power and interconnection, energy price, fiber, and capacity-sourcing tools
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `cloud.dchub/mcp-server`. Auth: none for the free tier; optional API key header or OAuth sign-in. Pricing: free tier (anonymous previews; a free key adds 2 full answers per tool per day, or 50 calls a day with an email); numeric data beyond that needs a paid plan ([pricing](https://dchub.cloud/pricing))
-
-- **[Invompt](https://invompt.com/docs)** by Invompt
-  - Description: Drafts invoices, quotes, estimates, and pro formas from a conversation, so you review every document before it goes to a client
-  - Install: `claude mcp add --transport http invompt https://mcp.invompt.com/mcp`, then `claude mcp login invompt`
-  - Features: Revise a selected document, reuse saved clients and business settings, start as a guest; emailing invoices needs a registered account
-  - Supports: Any MCP client (Streamable HTTP)
-  - Note: Registry: `com.invompt/invompt`. Auth: OAuth, including a guest option without an account. Pricing: free during prerelease; paid plans are not available yet ([terms](https://invompt.com/terms))
 
 - **[Aident Loadout](https://docs.aident.ai/loadout/overview)** by Aident AI
   - Description: One reusable set of connected apps plus expert-built skills for coding and chat agents; credentials stay in Aident Vault and every action is logged in Audit
