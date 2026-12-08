@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[Vidmoat](https://developer.vidmoat.com/developer)** by Buzz Innovations Ltd
+  - Description: Hosted AI video editor with a remote MCP server: agents import footage, apply timeline edits on a real multi-track timeline, preview frames and render MP4s
+  - Install: `claude mcp add --transport http vidmoat https://api.vidmoat.com/api/mcp`, then authenticate
+  - Features: Import footage, 65+ timeline commands, frame previews, rendering to MP4, transcription; the same projects open in the web editor and the Telegram bot (@vidmoat_bot)
+  - Supports: Any MCP client (Streamable HTTP)
+  - Note: Registry: `com.vidmoat/vidmoat`. Auth: OAuth or API key as a Bearer token. Pricing: test API keys are free on every plan; live MCP and API access need the Studio plan ($49/month) or above ([pricing](https://www.vidmoat.com/pricing))
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
