@@ -309,6 +309,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.robot-speed/mcp`. Auth: none for the 12 free tools; OAuth 2.1 or `X-API-Key` header for account tools. Pricing: free tools need no account; account tools need a paid Robot Speed plan ([pricing](https://www.robot-speed.com/pricing))
 
+- **[CallMeMCP](https://callmemcp.com/)** by Serdar Oztetik
+  - Description: Lets an agent call or text your own phone (iPhone or Android): it reads a question aloud, you answer out loud, and your spoken answer comes back as text
+  - Install: `claude mcp add --transport http call-me https://callmemcp.com/mcp`
+  - Features: `call`, `say`, `hang_up`, `poll_result`, `text`, `wait_for_reply`, `setup`; companion Claude Code plugin and skill in [radres/call-me](https://github.com/radres/call-me)
+  - Supports: Any MCP client (Streamable HTTP)
+  - Note: Registry: `com.callmemcp/call-me`. Auth: none, the tools take the 10-digit number shown under My Number in the /call-me app. Pricing: the app is a paid subscription, weekly $4.99 with a 3-day free trial or yearly $84.99, and there is no free plan ([App Store](https://apps.apple.com/app/call-me/id6789575165))
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
