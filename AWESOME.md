@@ -72,6 +72,8 @@ A carefully curated list of third-party tools for AI agents: Skills, MCP servers
 
 - **[claudemarketplaces.com](https://claudemarketplaces.com/)** - Community directory of Claude Code skills, plugin marketplaces, and MCP servers (independent project, not affiliated with Anthropic)
 
+- **[HOL Plugins](https://hol.org/plugins)** - Plugin discovery directory for Claude Code, Codex, Antigravity and other agent tools
+
 ### Notable Plugins
 
 - **[ralph-loop](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/ralph-loop)** by Anthropic - Runs the "Ralph Wiggum" technique inside a Claude Code session: a Stop hook feeds the same prompt back until a completion promise appears or an iteration limit is hit
