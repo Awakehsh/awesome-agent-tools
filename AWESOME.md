@@ -302,6 +302,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.kleaphq/kleap`. Auth: OAuth sign-in, or a `kleap_live_sk_` API key. Pricing: free plan with usage that refills over time and publishing on a kleap.io address; custom domains and more usage need a paid plan ([pricing](https://kleap.co/pricing))
 
+- **[Robot Speed](https://www.robot-speed.com/mcp)** by Robot Speed
+  - Description: SEO audits of any public URL, plus content, Search Console, and reporting tools for sites connected to Robot Speed
+  - Install: `claude mcp add --transport http robot-speed https://www.robot-speed.com/api/mcp`, then run `/mcp` to sign in (free tools only: `https://www.robot-speed.com/api/mcp/free`, no account)
+  - Features: `seo_plan`, `seo_audit`, `meta_tag_analyzer`, `schema_validator`, and other free audit tools; articles, content calendar, Search Console traffic, and white-label reports with an account (39 tools in total)
+  - Supports: Any MCP client (Streamable HTTP)
+  - Note: Registry: `io.github.robot-speed/mcp`. Auth: none for the 12 free tools; OAuth 2.1 or `X-API-Key` header for account tools. Pricing: free tools need no account; account tools need a paid Robot Speed plan ([pricing](https://www.robot-speed.com/pricing))
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
