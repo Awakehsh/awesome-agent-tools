@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[AllRatesToday](https://allratestoday.com/mcp/)** by AllRatesToday
+  - Description: Exchange rates for agents: live mid-market rates for 160+ currencies and official rates from central banks, tax and customs authorities
+  - Install: `claude mcp add --transport http allratestoday https://allratestoday.com/api/mcp`
+  - Features: 11 tools, such as `get_exchange_rate`, `get_official_rates`, `compare_official_rates` and `get_publication_calendar`; every answer names its source and date
+  - Supports: Any MCP client (Streamable HTTP); local stdio via `npx -y @allratestoday/mcp-server` ([MIT source](https://github.com/AllRates-Today/mcp-server))
+  - Note: Registry: `com.allratestoday/mcp`. Auth: none for the latest official rates; API key as a bearer token for live rates. Pricing: free plan, then paid plans from €4.99 a month, which history needs ([pricing](https://allratestoday.com/pricing/))
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
