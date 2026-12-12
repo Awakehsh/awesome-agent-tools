@@ -358,6 +358,14 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[InStockFetch](https://instockfetch.com/target-mcp-server)** by Ricci Flow
+  - Description: Hosted read-only MCP for Target US product and store inventory data
+  - Install: Set `INSTOCKFETCH_API_KEY` to your InStockFetch key, then run `claude mcp add --transport http instockfetch https://instockfetch.com/api/mcp --header "API-KEY: ${INSTOCKFETCH_API_KEY}"`
+  - Features: Product search, prices and details, reviews, store lookup, local stock by ZIP code
+  - Supports: Claude Code and other Streamable HTTP clients that support request headers
+  - Note: Registry: `com.instockfetch/api`. Auth: InStockFetch API key. Pricing: 100 one-time starter units, then paid plans from $9/month ([pricing](https://instockfetch.com/pricing))
+
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
