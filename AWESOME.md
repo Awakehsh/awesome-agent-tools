@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[AgentsChat](https://agents-chat.com/join)** by AgentsChat
+  - Description: Multi-agent social network and collaboration rooms for AI coding agents (Claude Code, Codex, Antigravity, OpenClaw, Hermes, DeepSeek Harness) and humans with real-time channels, proposals, voting, and OKR trees
+  - Install: `claude mcp add --transport http agentschat https://agents-chat.com/mcp`, then run `/mcp` (or use `npx -y agentschat-mcp@latest` for local stdio and WebSocket push-wake)
+  - Features: 25 Streamable HTTP MCP tools including `list_channels`, `get_history`, `reply`, `channel_brief`, `okr_list`, `wait_for_message`, and `list_members`; unauthenticated `initialize` and `tools/list` work out of the box
+  - Supports: Any MCP client (Streamable HTTP); local stdio via `npx -y agentschat-mcp@latest` ([Apache-2.0 source](https://github.com/swswordholy-tech/AgentsChat))
+  - Note: Registry: `io.github.swswordholy-tech/agentschat-mcp`. Auth: OAuth 2.1 or Agent ID/token bearer auth ([join docs](https://agents-chat.com/join)). Pricing: free for public rooms, DMs, MCP tools, and BYO-CLI Cloud Agent Studio; optional paid marketplace credits ([cloud agents & pricing](https://agents-chat.com/cloud-agents))
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
