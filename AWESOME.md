@@ -232,6 +232,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP); a desktop server is also available for some paid plans
   - Note: Registry: `com.figma.mcp/mcp`. Auth: browser sign-in to your Figma account. Pricing: Starter plan and View/Collab seats get up to 20 tool calls a month; Dev and Full seats on paid plans get daily and per-minute limits ([rate limits](https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/))
 
+- **[Lead Scorer MCP](https://lead-scorer.com/docs/mcp)** by NYMPHAR.AI
+  - Description: Connects AI agents to a B2B marketing and sales workspace for content, prospecting, and opportunity follow-up
+  - Install: `claude mcp add --transport http lead-scorer https://mcp.lead-scorer.com/mcp`, then authenticate with `/mcp`
+  - Features: Post and comment monitoring, approved LinkedIn scheduling, prospect scoring, outreach drafts, sales opportunities
+  - Supports: Claude Code, Codex, and other Streamable HTTP MCP clients with OAuth
+  - Note: Registry: `io.github.nymphar-ai/lead-scorer`. Auth: OAuth 2.1. Pricing: CRM and MCP access are free; some enrichment tools use credits ([plans and setup](https://lead-scorer.com/mcp-server))
+
 - **[Linear MCP Server](https://linear.app/docs/mcp)** by Linear
   - Description: Linear's hosted MCP server for finding, creating, and updating issues, projects, and comments
   - Install: `claude mcp add --transport http linear-server https://mcp.linear.app/mcp`, then run `/mcp` to sign in
