@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp)** by Improvado
+  - Description: Gives AI agents access to advertising, web analytics, and CRM data connected to an Improvado workspace
+  - Install: `claude mcp add --transport http improvado https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/`, then authenticate with `/mcp`
+  - Features: Compare spend and conversions across ad platforms, review campaign performance, and check for spend changes
+  - Supports: Remote MCP clients with Streamable HTTP and OAuth, including Claude Code, Cursor, and VS Code
+  - Note: Registry: `io.improvado/mcp`. Auth: OAuth. Pricing: limited free access per the [Improvado FAQ](https://improvado.io/company/is-improvado-right-for-you) and paid plans per [pricing](https://improvado.io/pricing).
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
