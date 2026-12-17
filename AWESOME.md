@@ -275,7 +275,7 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Note: Registry: `ai.looot/looot`. Auth: browser sign-in or a Bearer agent token. Pricing: prepaid balance, pay per call or per result, no subscription; catalog search tools are free ([pricing](https://docs.looot.ai/get-started/pricing-basics))
 
 - **[DC Hub](https://dchub.cloud/connect)** by DC Hub
-  - Description: Live data-center, power, grid, fiber, and deal data for data-center site selection, including the daily Data Center Power Index across 300+ markets
+  - Description: DC Hub is the orchestration layer for data center and energy intelligence; DC Hub Capacity Source listings now show up in AI-agent capacity answers, matched by size and city
   - Install: `claude mcp add dchub --transport http https://dchub.cloud/mcp`
   - Features: Market, power and interconnection, energy price, fiber, and capacity-sourcing tools
   - Supports: Any MCP client (Streamable HTTP)
