@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[CalculatorLib](https://calculatorlib.com/mcp/docs)** by CalculatorLib
+  - Description: Finds and runs 8,000+ calculators (finance, tax and payroll, health, math, statistics, dates), 67 unit-conversion categories and a step-by-step math solver; results include the inputs used and the formula filled in with your values
+  - Install: `claude mcp add --transport http calculatorlib https://calculatorlib.com/mcp`
+  - Features: read-only tools such as `search_calculators`, `run_calculator`, `convert_units`, `solve_math` and `get_data` (FX rates with source and date); missing inputs are refused rather than guessed; `initialize`, `tools/list` and `tools/call` work without an account
+  - Supports: Any MCP client (Streamable HTTP)
+  - Note: Registry: `com.calculatorlib/calculators`. Auth: none required; optional OAuth 2.1 or an API token as a Bearer token. Pricing: free without an account (60 calls/min per IP); a token raises the rate limit and its plan, including a free one, sets a monthly quota ([pricing](https://calculatorlib.com/pricing))
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
