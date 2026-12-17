@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[Magic Hour MCP Server](https://magichour.ai/mcp)** by Magic Hour
+  - Description: Hosted MCP server for AI video, image, and audio generation and editing (image-to-video, text-to-video, lip sync, talking photo, face swap, image editor, voice/music workflows)
+  - Install: `claude mcp add --scope user --transport http magic-hour https://mcp.magichour.ai/ --header "Authorization: Bearer YOUR_MAGIC_HOUR_API_KEY"` (or connect via OAuth at `https://mcp.magichour.ai/`)
+  - Features: OpenAPI-backed media creation and editing tools, async project polling (`wait_for_video_project`), read-only workflow guides (`magic-hour://workflows/index`), and public `initialize` / `tools/list` discovery
+  - Supports: Any MCP client (Streamable HTTP); [server source & user guide](https://github.com/magichourhq/magic-hour-mcp)
+  - Note: Registry: `io.github.magichourhq/magic-hour`. Auth: OAuth or Magic Hour API key as a Bearer token. Pricing: free account includes 300 signup credits (no card required); paid plans and one-time credit packs start at $19/month or $12/month billed yearly ([docs](https://github.com/magichourhq/magic-hour-mcp/blob/main/user.md), [pricing](https://magichour.ai/pricing))
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
