@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[Enhanciar](https://enhanciar.in/mcp)** by Enhanciar
+  - Description: Answers questions from a team's Slack, Gmail, Drive, Notion, Jira, Linear and GitHub with a link to every source, and drafts follow-ups for a person to approve
+  - Install: `claude mcp add --transport http enhanciar https://enhanciar.in/enhanciar/mcp/ --header "Authorization: Bearer dh_your_key"`
+  - Features: `query` (cited answers), `search_wiki`, `impact` (what a code change affects), `propose_action` (drafts only, nothing runs until a person approves it in the app)
+  - Supports: Any MCP client that can send an Authorization header (Streamable HTTP); Claude Desktop through `mcp-remote`
+  - Note: Registry: `in.enhanciar/enhanciar`. Auth: API key as a Bearer token. Pricing: no free tier; comes with the paid plan at $35 per person a month or $315 per person a year paid once ([docs](https://enhanciar.in/mcp))
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
