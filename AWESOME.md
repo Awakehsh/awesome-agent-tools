@@ -52,6 +52,9 @@ A carefully curated list of third-party tools for AI agents: Skills, MCP servers
 - **[context-engineering-kit](https://github.com/NeoLabHQ/context-engineering-kit)** by NeoLabHQ - Collection of context engineering techniques packaged as plugins, such as reflexion (reflection loops), code review, and spec-driven development
   - Install: `/plugin marketplace add NeoLabHQ/context-engineering-kit`, then for example `/plugin install reflexion@context-engineering-kit`
 
+- **[Emuly](https://github.com/codewarnab/emuly)** by codewarnab - Free, open-source (MIT) cloud Android emulators in your own GitHub Codespaces; the emuly-playbook skill lets agents start phones, install APKs, tap, read the screen and stream video over an HTTP API and CLI
+  - Install: `npx skills add https://emuly.xyz --skill emuly-playbook`
+
 ### Skill Installers
 
 - **[skills](https://github.com/vercel-labs/skills)** by Vercel - The `npx skills` CLI for the open Agent Skills ecosystem; installs skills from any GitHub repository into Claude Code, Codex, Cursor, OpenCode, and many other agents. Browse skills at [skills.sh](https://skills.sh)
