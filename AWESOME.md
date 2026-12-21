@@ -41,6 +41,10 @@ A carefully curated list of third-party tools for AI agents: Skills, MCP servers
   - Install: `/plugin marketplace add jangtrinh/design-os`, then `/plugin install design-os@design-os`
   - License: PolyForm Shield 1.0.0 (source-available)
 
+- **[Seedream Image](https://github.com/AceDataCloud/Skills/tree/main/skills/seedream-image)** by Ace Data Cloud - Uses Seedream to edit a reference image or extract positioned layers for separate revisions
+  - Install: `npx skills add AceDataCloud/Skills --skill seedream-image`
+  - Note: This Apache-2.0 skill uses a metered AI API and requires an Ace Data Cloud API key
+
 ### Development & Workflow Skills
 
 - **[Superpowers](https://github.com/obra/superpowers)** by Jesse Vincent - Software development methodology built from composable skills: brainstorming a spec, writing an implementation plan, then subagent-driven development with TDD and code review
