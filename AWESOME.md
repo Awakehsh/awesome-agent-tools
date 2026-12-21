@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[Leadsets](https://www.leadsets.ai/mcp)** by Leadsets
+  - Description: B2B people and company data for AI agents: search people and companies, enrich records, verify work emails, and scrape public company and careers pages
+  - Install: `claude mcp add --transport http leadsets https://mcp.leadsets.ai --header "Authorization: Bearer <LEADSETS_API_KEY>"`
+  - Features: `search_people`, `search_companies`, `enrich_person`, `enrich_company`, `verify_email`, `scrape_company`, `scrape_jobs`, `get_usage`
+  - Supports: Any MCP client (Streamable HTTP)
+  - Note: Registry: `io.github.leadsets/leadsets`. Auth: OAuth or API key as a Bearer token. Pricing: free plan with 1,000 free enrichments plus 100 free search records, no card; paid plans from $29/mo ([pricing](https://www.leadsets.ai/pricing))
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
