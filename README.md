@@ -188,6 +188,7 @@ Open-source contributions from this repository:
 - Watch this space!
 
 ---
+- [traxy](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine for B2B teams. Hosted OAuth ICP prospecting MCP (`https://api.traxy.ai/api/v1/mcp`) and 7 SKILL.md skills to find B2B leads and run LinkedIn and email outbound.
 
 ### 🌟 Curated Recommendations
 
