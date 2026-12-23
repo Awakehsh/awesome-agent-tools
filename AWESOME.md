@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[Plainprobe MCP tools](https://github.com/Plainprobe/plainprobe-mcp)** by Plainprobe
+  - Description: Two reading tools for agents, served by Apify's hosted MCP server: YouTube transcripts, and web pages, PDF, DOCX or PPTX files as Markdown
+  - Install: `claude mcp add --transport http plainprobe "https://mcp.apify.com?tools=plainprobe/youtube-transcript-ai,plainprobe/url-to-markdown"`, then run `/mcp` to sign in
+  - Features: Transcripts of videos, playlists and channels with links to the second; Markdown with title, author, date and token count
+  - Supports: Any MCP client (Streamable HTTP)
+  - Note: Registry: `io.github.Plainprobe/plainprobe-actors`. Auth: Apify sign-in (OAuth) or an Apify API token (Bearer). Pricing: $2 per 1,000 transcripts and $1 per 1,000 pages, first 100 of each free until 31 January 2027 ([docs](https://github.com/Plainprobe/plainprobe-mcp))
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
