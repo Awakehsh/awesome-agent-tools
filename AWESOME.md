@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[Adspy](https://www.adspy.sh/features/mcp)** by BURIZA
+  - Description: Researches public ads from Meta and Google, TikTok and Pinterest ads in the regions its docs name, and brands' organic TikTok, YouTube and Instagram posts from an AI assistant
+  - Install: `claude mcp add --transport http --scope user adspy https://www.adspy.sh/mcp`, then sign in with `claude mcp login adspy`
+  - Features: ad search by keyword or by meaning, similar ads by shared AI tags, the stored AI reading of an ad (hook, angle, format, transcript) where available, brand analyses with sample sizes and 95% intervals, followed brands and shared collections, organic posts and the posts that later ran as ads; 49 research tools
+  - Supports: Claude, ChatGPT, Claude Code, Codex, and any MCP client with Streamable HTTP and OAuth 2.1
+  - Note: Registry: `sh.adspy/adspy`. Auth: OAuth 2.1. Pricing: no free tier; plans from $19 a month, the first subscription starts with a 3-day trial, card required ([pricing](https://www.adspy.sh/pricing), [connect](https://www.adspy.sh/connect)). Shows observed public ads and posts, never spend, conversions or ROAS. Not AdSpy (adspy.com)
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
