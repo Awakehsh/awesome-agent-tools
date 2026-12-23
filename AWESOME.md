@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[AI Fusion One](https://theaiworldnetwork.com/docs)** by All AI LLC
+  - Description: Gives agents sourced answers, with sources, retrieval time, confidence and limitations, for company filings, email validation, website security checks, recalls and government data lookups
+  - Install: `claude mcp add --transport http aifusionone https://theaiworldnetwork.com/mcp`
+  - Features: Sourced company and filing lookups, supplier verification evidence, email validation, website DNS/TLS/security-header checks, currency and unit conversion, recalls, weather and US government data; free `find_tools` search
+  - Supports: Any MCP client (Streamable HTTP)
+  - Note: Registry: `com.theaiworldnetwork/aifusionone`. Auth: none for free trial calls. Pricing: 3 free trial calls a day, then pay per call from $0.005 ([pricing](https://theaiworldnetwork.com/pricing))
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
