@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[MartLLM](https://martllm.com/docs/mcp)** by MartLLM
+  - Description: Compares the live price of chat, image, video, music and speech models across sellers and calls the chosen one through a single OpenAI- and Anthropic-compatible endpoint
+  - Install: `claude mcp add --transport http martllm https://api.martllm.com/mcp --header "Authorization: Bearer YOUR_API_KEY"`; the read-only catalog is also open at `https://api.martllm.com/mcp/public` with no key
+  - Features: `list_models` searches by type and by words in the id or name, `get_model` shows one model's per-unit price, `quote` prices a call before it is made, and one chat completion runs the bought call; a failed request is not billed
+  - Supports: Any MCP client (Streamable HTTP)
+  - Note: Registry: `com.martllm/mcp`. Auth: Bearer API key for paid calls; `initialize` and `tools/list` answer without a key. Pricing: no free tier, pay-as-you-go from $5 of credit with no monthly fee ([pricing](https://martllm.com/llm-api-pricing))
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
