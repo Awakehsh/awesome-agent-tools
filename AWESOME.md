@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[LinkedCamp](https://docs.linkedcamp.com/mcp/overview)** by LinkedCamp
+  - Description: LinkedIn and email outreach for agents: build campaigns and sequences, manage leads, triage a unified inbox, and pull reports
+  - Install: `claude mcp add --transport http linkedcamp https://mcp.linkedcamp.com/mcp`, then authenticate with `/mcp`
+  - Features: 133 tools for campaigns, sequences, leads, inbox and analytics, 5 guided prompts, read-only and read-write access levels, destructive tools marked for confirmation
+  - Supports: Any MCP client (Streamable HTTP)
+  - Note: Registry: `com.linkedcamp/mcp`. Auth: OAuth 2.1 or API key. Pricing: no free tier; needs a paid LinkedCamp plan, Pro or Agency ([pricing](https://www.linkedcamp.com/pricing))
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
