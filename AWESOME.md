@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[TokPortal](https://developers.tokportal.com/mcp)** by TokPortal
+  - Description: Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
+  - Install: `claude mcp add --transport http tokportal https://app.tokportal.com/api/ext/mcp`
+  - Features: List available countries, quote an account at the connected workspace's rates, schedule videos, retrieve post analytics
+  - Supports: Claude Code, Cursor, Codex and other Streamable HTTP clients
+  - Note: Registry: `com.tokportal/mcp`. Auth: OAuth or workspace API key. Pricing: account quotes are free, managed accounts are paid in credits ([pricing](https://developers.tokportal.com/credits/)). Use read-only access for quotes and analytics. Full access can place orders and publish content.
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
