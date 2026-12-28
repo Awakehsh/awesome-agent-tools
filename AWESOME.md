@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[Airscale](https://docs.airscale.io/mcp/airscale-mcp-server)** by Airscale
+  - Description: B2B prospecting from an AI assistant: find companies and decision-makers, enrich emails and phone numbers with waterfall enrichment across 30+ data providers, and run AI research
+  - Install: `claude mcp add --transport http airscale https://mcp.airscale.io/mcp`, then run `/mcp` to sign in
+  - Features: 45 tools for people and company search, company lookalikes, filter discovery, contact and profile enrichment, Airsearch natural-language research, and downloadable exports
+  - Supports: Any MCP client (Streamable HTTP); ChatGPT and Claude setup guides in the docs
+  - Note: Registry: `io.airscale/airscale`. Auth: OAuth browser sign-in, or an API key loaded from a protected runtime for trusted developer clients. Pricing: 14-day free trial, then paid plans from $49/mo ([pricing](https://airscale.io/pricing))
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
