@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[Shuka Price](https://shukaplanet.com/developers/mcp/)** by Shuka Planet
+  - Description: Checks and compares AI subscription prices (ChatGPT Plus, Claude Pro, Gemini and others) with sources and check dates, sorted by price only
+  - Install: `claude mcp add --transport http shuka-price https://shukaplanet.com/mcp`
+  - Features: Read-only price lookup and comparison across market samples; our own Plus ¥128 sample is labeled and not pinned
+  - Supports: Any MCP client (Streamable HTTP)
+  - Note: Registry: `com.shukaplanet/shuka-price`. Auth: none. Pricing: the MCP endpoint is free with no key ([docs](https://shukaplanet.com/developers/mcp/))
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
