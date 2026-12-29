@@ -363,7 +363,7 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Install: `claude mcp add --transport http allai-api https://allai-api.allaihq.workers.dev/mcp`
   - Features: PDF and Word document generation, PDF form filling from JSON, PDF merge and split, Markdown to PDF, QR codes and barcodes, validators and small-business calculators
   - Supports: Any MCP client (Streamable HTTP)
-  - Note: Registry: `com.allaiforms/allai-api`. Auth: none for 3 free calls a day (documents marked PREVIEW); API key for prepaid credits. Pricing: one-time prepaid credit packs from $0.99, no subscription ([home](https://allai-api.allaihq.workers.dev/))
+  - Note: Registry: `com.allaiforms/allai-api`. Auth: none for 3 free calls a day (documents marked PREVIEW); API key for prepaid credits. Pricing: one-time prepaid credit packs from $0.99 ([home](https://allai-api.allaihq.workers.dev/))
 
 ## 🧰 Agent Runtimes & Orchestration
 
