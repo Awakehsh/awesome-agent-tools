@@ -358,6 +358,13 @@ Remote MCP endpoints whose backend is not open source. Each is listed in the [MC
   - Supports: Any MCP client (Streamable HTTP)
   - Note: Registry: `io.github.shivanshmehendiratta/groundsocial`. Auth: OAuth 2.1 or API key as a Bearer token. Pricing: 100 free credits on signup with no card, then prepaid credit packs from $10 per 10,000 ([pricing](https://groundsocial.dev/pricing))
 
+- **[Altworthy](https://altworthy.com/agents)** by Scheduled B.V.
+  - Description: Find alternatives to Big Tech apps and check who owns them.
+  - Install: `claude mcp add --transport http altworthy https://altworthy.com/mcp`
+  - Features: free-plan and self-hosting filters, comparisons of up to four products, dated sources for ownership, pricing and licensing
+  - Supports: Claude Code, Codex and other Streamable HTTP clients
+  - Note: Registry: `com.altworthy/directory`. Auth: none for ten lookup tools. OAuth 2.1 for product submissions, corrections and status. Pricing: free, up to 1,000 product results per day per person or address ([docs](https://altworthy.com/agents)).
+
 ## 🧰 Agent Runtimes & Orchestration
 
 ### Runtimes & Orchestrators
